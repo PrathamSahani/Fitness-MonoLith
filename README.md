@@ -98,7 +98,8 @@ For issues or questions:
 - [OpenAPI Specification](https://spec.openapis.org/)
 
 
-https://candidatelaunchst.onvue.com/launch?access_code=657798854&chat=false&locale=en-US&session_id=65341046
+https://examlaunchpad.pearsonvue.com/entry-point/launch-exam/MICROSOFT/OP?registrationToken=VJFD0UyWjB7bWTnF%2FLKjmrC%2FSc6J7%2BIgebuJEVn6gJGDKNta4h%2BH0qKh5tWiRLt%2FBn5s4JV5OG%2F0IXqxkJ%2FERO5Lgzdm%2B7NfDWo3%2B1JCqsrDcVxdjUj5iKBJ61QXmaYvG%2Bu%2Bf97L2sZP1BW0FmQ8rg%3D%3D&locale=en-US
+
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
 ---
