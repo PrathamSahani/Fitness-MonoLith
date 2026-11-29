@@ -97,8 +97,6 @@ For issues or questions:
 - [JWT.io](https://jwt.io) - Token inspection and debugging
 - [OpenAPI Specification](https://spec.openapis.org/)
 
-https://drive.google.com/drive/folders/1BxiNFNc15MVeTF_Uy-zxlmE-CIAeIRgr?usp=sharing
-
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
 ---
